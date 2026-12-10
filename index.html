@@ -1,0 +1,1018 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ssorabvii — ft / lf list</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Inter & Plus Jakarta Sans fonts for a clean minimalist aesthetic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      background-color: #FDF9FA; /* Soft pastel cream-pink background */
+      color: #4A3F44;
+    }
+    /* Hide horizontal scrollbar while allowing smooth scroll */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-14 selection:bg-pink-100 selection:text-pink-700">
+
+  <!-- Toast Notification for Copy Action -->
+  <div id="toast" class="fixed bottom-6 left-1/2 transform -translate-x-1/2 bg-[#4A3F44] text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg opacity-0 pointer-events-none transition-all duration-300 z-50 flex items-center gap-2">
+    <span>♡</span>
+    <span id="toast-msg">copied ssorabvii to clipboard!</span>
+  </div>
+
+  <!-- Main Centered Container -->
+  <div class="max-w-lg mx-auto px-4 pt-7">
+
+    <!-- 1. Header / Profile Section -->
+    <header class="bg-white rounded-3xl p-5 shadow-sm border border-pink-100/90 mb-4 relative overflow-hidden">
+      <!-- Subtle decorative pastel glow -->
+      <div class="absolute -top-10 -right-10 w-28 h-28 bg-pink-50 rounded-full blur-2xl pointer-events-none"></div>
+
+      <div class="flex items-start justify-between gap-3 relative z-10">
+        <div class="space-y-1">
+          <!-- Status Badge -->
+          <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-emerald-50/80 text-emerald-600 border border-emerald-200/60 mb-1">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+            open for trades
+          </div>
+
+          <!-- User & Display Name -->
+          <div class="space-y-0.5 text-sm">
+            <p class="font-semibold text-gray-800 tracking-tight">
+              user <span class="text-pink-400 mx-0.5">♡</span> <span id="username-text">ssorabvii</span>
+            </p>
+            <p class="font-medium text-gray-600">
+              dn <span class="text-pink-400 mx-0.5">♡</span> ryul
+            </p>
+          </div>
+
+          <!-- Timezone -->
+          <p class="text-xs text-gray-400 pt-1">
+            timezone: thailand (gmt+7)
+          </p>
+        </div>
+
+        <!-- Copy Username Button -->
+        <button onclick="copyUsername()" class="p-3 rounded-2xl bg-pink-50/80 hover:bg-pink-100/80 active:scale-95 text-pink-600 transition-all text-[11px] font-semibold flex flex-col items-center justify-center shrink-0 border border-pink-200/60" title="Copy Username">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mb-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+          </svg>
+          <span>copy user</span>
+        </button>
+      </div>
+
+      <!-- Trade Hub / PS Note -->
+      <div class="mt-4 pt-3 border-t border-pink-50 text-xs italic text-pink-600/90 flex items-center gap-1.5">
+        <span>⋆｡°✩</span>
+        <span>i dont do global trades, trade hub only or my ps if thats okay!</span>
+      </div>
+    </header>
+
+    <!-- 2. Trade Rules & Ratios Section -->
+    <section class="bg-white/90 rounded-3xl p-5 mb-5 border border-rose-100/80 shadow-sm text-xs text-gray-600">
+      <div class="flex items-center justify-between mb-2.5">
+        <h2 class="text-sm font-bold text-gray-800 tracking-wide lowercase">ratio</h2>
+        <span class="px-2.5 py-0.5 rounded-full bg-pink-50 text-pink-600 font-semibold text-[11px] border border-pink-100">
+          you : me
+        </span>
+      </div>
+
+      <!-- Ratio Grid -->
+      <div class="grid grid-cols-2 gap-x-4 gap-y-1.5 bg-[#FDF9FA] p-3.5 rounded-2xl border border-pink-100/60 text-gray-700 font-medium mb-3.5">
+        <div class="flex items-center justify-between">
+          <span>𓈒 new <span class="text-pink-400">♡</span> new</span>
+          <span class="font-semibold text-gray-800">1:1</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span>𓈒 old <span class="text-pink-400">♡</span> old</span>
+          <span class="font-semibold text-gray-800">1:1</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span>𓈒 new <span class="text-pink-400">♡</span> old</span>
+          <span class="font-semibold text-gray-800">1:3</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span>𓈒 old <span class="text-pink-400">♡</span> new</span>
+          <span class="font-semibold text-gray-800">3:1</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span>poster <span class="text-pink-400">♡</span> gala</span>
+          <span class="font-semibold text-gray-800">2:1</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span>semi-new</span>
+          <span class="font-semibold text-gray-800">2:1</span>
+        </div>
+      </div>
+
+      <!-- Additional Trade Notes -->
+      <div class="space-y-1.5 text-gray-600 leading-relaxed">
+        <p class="flex items-start gap-2">
+          <span class="text-pink-400 shrink-0">♡</span>
+          <span>you can reserve cards, just lmk</span>
+        </p>
+        <p class="flex items-start gap-2">
+          <span class="text-pink-400 shrink-0">♡</span>
+          <span>some cards may have already been traded but i forgot to remove them, so pls ask if theyre still avail</span>
+        </p>
+      </div>
+
+      <!-- Footnote -->
+      <div class="mt-3 pt-2.5 border-t border-gray-100 text-[11px] text-gray-400 text-center">
+        new / semi-new = within 3 weeks of last update
+      </div>
+    </section>
+
+    <!-- 3. Navigation Tabs (FT vs LF) -->
+    <div class="grid grid-cols-2 gap-2 bg-pink-100/50 p-1.5 rounded-2xl mb-4 border border-pink-100/80">
+      <button id="tab-ft" onclick="switchTab('ft')" class="py-2.5 px-4 rounded-xl text-xs font-bold bg-white text-gray-800 shadow-sm transition-all">
+        for trade (ft)
+      </button>
+      <button id="tab-lf" onclick="switchTab('lf')" class="py-2.5 px-4 rounded-xl text-xs font-medium text-gray-500 hover:text-gray-700 transition-all">
+        looking for (lf)
+      </button>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- SECTION 1: FT (FOR TRADE) - TEXT ONLY      -->
+    <!-- ========================================== -->
+    <div id="section-ft">
+      <!-- Collection Title & Search Input -->
+      <div class="mb-3 space-y-2.5">
+        <div class="flex items-center justify-between px-1">
+          <div class="flex items-center gap-1.5">
+            <span class="text-pink-400 text-xs">✦</span>
+            <h2 class="text-xs font-bold uppercase tracking-wider text-gray-700">Galactic</h2>
+            <span class="text-[11px] text-gray-400">• sorted by group</span>
+          </div>
+          <span id="ft-count" class="text-[11px] font-medium text-gray-400"></span>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="relative">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1010.5 18a7.5 7.5 0 006.15-3.35z" />
+          </svg>
+          <input
+            id="ft-search"
+            type="text"
+            oninput="handleSearch()"
+            placeholder="search group, set, or member (e.g. heeseung, wda, aespa)..."
+            class="w-full pl-9 pr-9 py-2.5 rounded-2xl bg-white border border-pink-100/90 text-xs text-gray-700 placeholder-gray-400 focus:outline-none focus:border-pink-300 shadow-2xs transition-all"
+          />
+          <button
+            id="clear-search-btn"
+            onclick="clearSearch()"
+            class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600 text-xs px-1"
+            title="Clear search"
+          >✕</button>
+        </div>
+      </div>
+
+      <!-- Status Filter Pills -->
+      <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 mb-3">
+        <button onclick="filterFT('all')" data-filter="all" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-[#4A3F44] text-white transition-all shrink-0 shadow-2xs">
+          all
+        </button>
+        <button onclick="filterFT('available')" data-filter="available" class="filter-btn px-4 py-2 rounded-full text-xs font-medium bg-white text-gray-600 border border-pink-100 hover:bg-pink-50/50 transition-all shrink-0">
+          available
+        </button>
+        <button onclick="filterFT('reserved')" data-filter="reserved" class="filter-btn px-4 py-2 rounded-full text-xs font-medium bg-white text-gray-600 border border-pink-100 hover:bg-pink-50/50 transition-all shrink-0">
+          reserved
+        </button>
+      </div>
+
+      <!-- Clean Grouped Text-Only List -->
+      <div id="ft-grid" class="space-y-3">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- SECTION 2: LF (LOOKING FOR)                -->
+    <!-- ========================================== -->
+    <div id="section-lf" class="hidden space-y-4">
+      
+      <!-- Decorative LF Header -->
+      <div class="text-center py-1">
+        <h2 class="text-base font-bold text-gray-800 tracking-wide">
+          ‧ ˙𓈒໒ Lf
+        </h2>
+      </div>
+
+      <!-- PRIO Box -->
+      <div class="bg-white rounded-3xl p-5 shadow-sm border border-rose-100/90">
+        <div class="flex items-center gap-2 mb-3">
+          <span class="px-2.5 py-0.5 rounded-full bg-rose-100/80 text-rose-600 text-[11px] font-bold tracking-wider uppercase">
+            PRIO
+          </span>
+          <span class="text-[11px] text-gray-400">high priority</span>
+        </div>
+
+        <div class="space-y-2 text-xs">
+          <div class="p-3 rounded-2xl bg-[#FDF9FA] border border-rose-100/70 flex items-center justify-between gap-2">
+            <div>
+              <span class="font-bold text-gray-800">GIRL HERO:</span>
+              <span class="text-gray-600 ml-1">wonyoung, rei</span>
+            </div>
+            <span class="text-pink-400 text-xs">♡</span>
+          </div>
+
+          <div class="p-3 rounded-2xl bg-[#FDF9FA] border border-rose-100/70 flex items-center justify-between gap-2">
+            <div>
+              <span class="text-gray-600">p1h</span>
+              <span class="font-bold text-gray-800 mx-0.5">DUH:</span>
+              <span class="text-gray-600">Theo, Soul</span>
+            </div>
+            <span class="text-pink-400 text-xs">♡</span>
+          </div>
+
+          <div class="p-3 rounded-2xl bg-[#FDF9FA] border border-rose-100/70 flex items-center justify-between gap-2">
+            <div>
+              <span class="text-gray-600">red velvet</span>
+              <span class="font-bold text-gray-800 mx-0.5">HT</span>
+              <span class="text-rose-500 font-medium">except seulgi</span>
+            </div>
+            <span class="text-pink-400 text-xs">♡</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARDS I ALWAYS ACCEPT Box -->
+      <div class="bg-white rounded-3xl p-5 shadow-sm border border-pink-100/90">
+        <div class="flex items-center gap-2 mb-3">
+          <span class="px-2.5 py-0.5 rounded-full bg-pink-100/80 text-pink-600 text-[11px] font-bold tracking-wider uppercase">
+            CARDS I ALWAYS ACCEPT
+          </span>
+        </div>
+
+        <div class="space-y-2 text-xs">
+          <div class="p-3 rounded-2xl bg-gray-50/70 border border-gray-100 flex items-center justify-between">
+            <div>
+              <span class="text-gray-600">H2H</span>
+              <span class="font-bold text-gray-800 mx-1">SUGAR &amp; SPICE</span>
+              <span class="text-gray-400">— any member</span>
+            </div>
+            <span class="text-gray-300">𓈒</span>
+          </div>
+
+          <div class="p-3 rounded-2xl bg-gray-50/70 border border-gray-100 flex items-center justify-between">
+            <div>
+              <span class="text-gray-600">RIIZE</span>
+              <span class="font-bold text-gray-800 mx-1">FAME</span>
+              <span class="text-gray-400">— any member</span>
+            </div>
+            <span class="text-gray-300">𓈒</span>
+          </div>
+
+          <div class="p-3 rounded-2xl bg-gray-50/70 border border-gray-100 flex items-center justify-between">
+            <div>
+              <span class="text-gray-600">RVV</span>
+              <span class="font-bold text-gray-800 mx-1">COSMIC</span>
+              <span class="text-gray-400">— any member</span>
+            </div>
+            <span class="text-gray-300">𓈒</span>
+          </div>
+
+          <div class="p-3 rounded-2xl bg-gray-50/70 border border-gray-100 flex items-center justify-between">
+            <div>
+              <span class="text-gray-600">TWICE</span>
+              <span class="font-bold text-gray-800 mx-1">TOL</span>
+              <span class="text-gray-400">— any member</span>
+            </div>
+            <span class="text-gray-300">𓈒</span>
+          </div>
+
+          <div class="p-3 rounded-2xl bg-gray-50/70 border border-gray-100 flex items-center justify-between">
+            <div>
+              <span class="text-gray-600">IVE</span>
+              <span class="font-bold text-gray-800 mx-1">LOVE DIVE</span>
+              <span class="text-gray-400">— any member</span>
+            </div>
+            <span class="text-gray-300">𓈒</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- JavaScript Logic -->
+  <script>
+    // Complete "Galactic" For Trade (FT) collection sorted by group
+    // status: "available" | "reserved"
+    const ftGroups = [
+      {
+        group: "&TEAM",
+        sets: [
+          { set: "MARK ON ME", members: "EJ, Fuma, K", status: "available" },
+          { set: "WE ON FIRE", members: "Jo 2x", status: "available" },
+          { set: "Yukiakari", members: "K, Maki", status: "available" }
+        ]
+      },
+      {
+        group: "A2O Lite",
+        sets: [
+          { set: "NEON", members: "Aijing, Merci 2x, Rada, Xili, Young 2x", status: "available" }
+        ]
+      },
+      {
+        group: "A2O Soul",
+        sets: [
+          { set: "Superstar", members: "JUNE, SORA", status: "available" }
+        ]
+      },
+      {
+        group: "aespa",
+        sets: [
+          { set: "Armageddon", members: "Giselle, Karina 2x", status: "available" },
+          { set: "Colors", members: "Giselle", status: "available" },
+          { set: "FIREWORKS", members: "Giselle", status: "available" },
+          { set: "Lemonade", members: "Giselle", status: "available" },
+          { set: "WDA", members: "Giselle, Karina 2x", status: "available" },
+          { set: "SYNK", members: "Winter", status: "available" }
+        ]
+      },
+      {
+        group: "AHOF",
+        sets: [
+          { set: "Run To You", members: "HAN, Jeongwoo, Steven", status: "available" }
+        ]
+      },
+      {
+        group: "ALD1",
+        sets: [
+          { set: "No School TMRW", members: "Anxin, Leo, Sanghyeon", status: "available" },
+          { set: "UNBREAKABLE", members: "Anxin", status: "available" }
+        ]
+      },
+      {
+        group: "AND2BLE",
+        sets: [
+          { set: "ATTRACTION", members: "Yujin 2x", status: "available" }
+        ]
+      },
+      {
+        group: "Apink",
+        sets: [
+          { set: "Love", members: "Hayoung, Namjoo 2x", status: "available" }
+        ]
+      },
+      {
+        group: "ARTMS",
+        sets: [
+          { set: "Aura Ver.1", members: "Choerry, JinSoul", status: "available" },
+          { set: "WOW", members: "Choerry", status: "available" }
+        ]
+      },
+      {
+        group: "ASTRO",
+        sets: [
+          { set: "All Light", members: "Cha Eunwoo, Rocky", status: "available" }
+        ]
+      },
+      {
+        group: "ATEEZ",
+        sets: [
+          { set: "Aniteez", members: "Mingi, Wooyoung", status: "available" },
+          { set: "Work", members: "Hongjoong, Mingi, Yeosang, Yunho", status: "available" },
+          { set: "Your Fantasy", members: "Mingi, San 2x, Wooyoung 2x, Yunho 2x", status: "available" },
+          { set: "LemonDrop", members: "San, Wooyoung, Yunho", status: "available" },
+          { set: "Part 5", members: "Mingi, Yeosang, Yunho", status: "available" }
+        ]
+      },
+      {
+        group: "Baby DONT Cry",
+        sets: [
+          { set: "Our vibe", members: "Kanny", status: "available" },
+          { set: "IDC", members: "Mia", status: "available" }
+        ]
+      },
+      {
+        group: "BABYMONSTER",
+        sets: [
+          { set: "SugarHIT", members: "BABYMONSTER (group)", status: "available" },
+          { set: "Choom", members: "Asa, Chiquita, Pharita", status: "available" },
+          { set: "DRIP", members: "Rami", status: "available" },
+          { set: "Summer", members: "Ruka", status: "available" },
+          { set: "WGU", members: "Rora", status: "available" }
+        ]
+      },
+      {
+        group: "BESTie",
+        sets: [
+          { set: "MB Love Options", members: "Dahye 2x", status: "available" }
+        ]
+      },
+      {
+        group: "BLACKPINK",
+        sets: [
+          { set: "Deadline", members: "Rosé", status: "available" },
+          { set: "Pink Venom", members: "Jisoo", status: "available" },
+          { set: "Summer", members: "Lisa", status: "available" },
+          { set: "Monochromatic", members: "Rosé", status: "available" },
+          { set: "The Album", members: "Jennie", status: "available" }
+        ]
+      },
+      {
+        group: "BTS",
+        sets: [
+          { set: "Arirang", members: "J-hope, Jin", status: "available" },
+          { set: "Dynamite", members: "RM 2x, V, J-Hope, Jin", status: "available" },
+          { set: "Fallen", members: "Jimin", status: "available" },
+          { set: "LY E", members: "Jungkook", status: "available" },
+          { set: "PTD", members: "V", status: "available" }
+        ]
+      },
+      {
+        group: "CORTIS",
+        sets: [
+          { set: "GREENGREEN", members: "Martin", status: "available" },
+          { set: "Unexpected", members: "James, Martin", status: "available" }
+        ]
+      },
+      {
+        group: "CRAVITY",
+        sets: [
+          { set: "DARE TO CRAVE", members: "Hyeongjun, Wonjin, Minhee", status: "available" },
+          { set: "FINE ver.", members: "Seongmin", status: "available" }
+        ]
+      },
+      {
+        group: "ENHYPEN",
+        sets: [
+          { set: "B PARADISE", members: "Jungwon", status: "available" },
+          { set: "MINE", members: "Sunoo", status: "available" },
+          { set: "Orange Blood", members: "Jungwon, Sunoo", status: "available" },
+          { set: "R:U", members: "Heeseung", status: "reserved" },
+          { set: "THE SIN BLISS", members: "Jungwon 2x, Sunghoon", status: "available" }
+        ]
+      },
+      {
+        group: "f(x)",
+        sets: [
+          { set: "4WALLS", members: "Victoria", status: "available" }
+        ]
+      },
+      {
+        group: "FIFTY FIFTY",
+        sets: [
+          { set: "STARRY NIGHT", members: "Athena", status: "available" }
+        ]
+      },
+      {
+        group: "fromis_9",
+        sets: [
+          { set: "VitaminMEz", members: "Chaeyoung, Nagyung 2x", status: "available" },
+          { set: "FO20 FC", members: "Jiwon 2x", status: "available" }
+        ]
+      },
+      {
+        group: "Heart of Women",
+        sets: [
+          { set: "Legacy", members: "JI HYUN, LIRI", status: "available" }
+        ]
+      },
+      {
+        group: "Hearts2Hearts",
+        sets: [
+          { set: "Rude", members: "Jiwoo", status: "available" }
+        ]
+      },
+      {
+        group: "I-DLE",
+        sets: [
+          { set: "We Are", members: "Shuhua, Minnie", status: "available" },
+          { set: "We Made", members: "YUQI", status: "available" }
+        ]
+      },
+      {
+        group: "ifeye",
+        sets: [
+          { set: "JEWEL Ver.", members: "Rahee 2x", status: "available" }
+        ]
+      },
+      {
+        group: "ILLIT",
+        sets: [
+          { set: "Freerider", members: "Iroha, Yunah", status: "available" },
+          { set: "ILY", members: "Yunah 2x, Minju", status: "available" },
+          { set: "Jellyous", members: "Iroha, Yunah", status: "available" },
+          { set: "Your Back", members: "Minju", status: "available" }
+        ]
+      },
+      {
+        group: "ITZY",
+        sets: [
+          { set: "GOLD", members: "Yuna", status: "available" },
+          { set: "Imaginary friend", members: "Ryujin, Yeji", status: "available" },
+          { set: "Midzy", members: "Chaeryeong 2x, Ryujin", status: "available" },
+          { set: "TUNNEL VISION WT", members: "All (Chaeryeong 2x, lia 2x)", status: "available" }
+        ]
+      },
+      {
+        group: "IVE",
+        sets: [
+          { set: "SWITCH", members: "All", status: "available" },
+          { set: "LD", members: "Gaeul, Rei", status: "available" }
+        ]
+      },
+      {
+        group: "IZ*ONE",
+        sets: [
+          { set: "ACT IV", members: "Chaewon, Yena", status: "available" }
+        ]
+      },
+      {
+        group: "izna",
+        sets: [
+          { set: "HWC", members: "Mai", status: "available" }
+        ]
+      },
+      {
+        group: "KATSEYE",
+        sets: [
+          { set: "Wild", members: "Daniela 2x, Yoonchae", status: "available" },
+          { set: "Klub", members: "Megan 2x", status: "available" },
+          { set: "Wild Heart", members: "Megan, Yoonchae", status: "available" },
+          { set: "Iconic", members: "Yoonchae", status: "available" },
+          { set: "Dot Lips", members: "Yoonchae", status: "available" },
+          { set: "HC Photocard Ver", members: "Daniela", status: "available" }
+        ]
+      },
+      {
+        group: "Kep1er",
+        sets: [
+          { set: "Sunkissed", members: "Hiyyih, Kang Yeseo", status: "available" }
+        ]
+      },
+      {
+        group: "KICKFLIP",
+        sets: [
+          { set: "BETWEEN US", members: "Donghwa, Donghyeon, Juwang, Kyehoon", status: "available" }
+        ]
+      },
+      {
+        group: "KiiiKiii",
+        sets: [
+          { set: "NO JAM NO LIFE", members: "All (except haum)", status: "available" }
+        ]
+      },
+      {
+        group: "LE SSERAFIM",
+        sets: [
+          { set: "CLB", members: "Chaewon, Kazuha 2x, Sakura", status: "available" },
+          { set: "Iconic", members: "Eunchae 2x, Kazuha", status: "available" },
+          { set: "Pure Flow", members: "Eunchae", status: "available" }
+        ]
+      },
+      {
+        group: "LNGSHOT",
+        sets: [
+          { set: "Facetime", members: "Ohyul 2x", status: "available" }
+        ]
+      },
+      {
+        group: "MAMAMOO",
+        sets: [
+          { set: "I SAY", members: "Wheein", status: "available" }
+        ]
+      },
+      {
+        group: "MEOVV",
+        sets: [
+          { set: "Burning Up", members: "Gawon", status: "available" }
+        ]
+      },
+      {
+        group: "MONSTA X",
+        sets: [
+          { set: "FL", members: "Hyungwon", status: "available" }
+        ]
+      },
+      {
+        group: "NCT",
+        sets: [
+          { set: "BLINGY", members: "Haechan, Johnny, Taeyong", status: "available" },
+          { set: "Both Sides E", members: "Jaemin, Jeno", status: "available" },
+          { set: "Cherry Bomb", members: "Doyoung", status: "available" },
+          { set: "Energy", members: "Haechan, Jisung 2x, Chenle", status: "available" }
+        ]
+      },
+      {
+        group: "NCT WISH",
+        sets: [
+          { set: "I SPY", members: "Sakuya, Yushi", status: "available" },
+          { set: "Songbird", members: "Sion, Yushi", status: "available" }
+        ]
+      },
+      {
+        group: "NewJeans",
+        sets: [
+          { set: "Cookie", members: "Minji", status: "available" },
+          { set: "Curly, Curly 3", members: "Danielle", status: "available" },
+          { set: "Monochromatic", members: "Danielle", status: "available" },
+          { set: "NJZ", members: "Hanni, Minji", status: "available" }
+        ]
+      },
+      {
+        group: "NEXZ",
+        sets: [
+          { set: "NALLINA", members: "Haru, Sogeon", status: "available" }
+        ]
+      },
+      {
+        group: "NMIXX",
+        sets: [
+          { set: "Blue Valentine", members: "Haewon, Sullyoon", status: "available" },
+          { set: "Heavy serenade", members: "All (Bae 2x, Kyujin 2x)", status: "available" }
+        ]
+      },
+      {
+        group: "oftheblue",
+        sets: [
+          { set: "OUT OF THE BLUE", members: "Kangian", status: "available" }
+        ]
+      },
+      {
+        group: "OMAGA X",
+        sets: [
+          { set: "IYKYK", members: "Hangyeom, Junghoon, Sebin", status: "available" }
+        ]
+      },
+      {
+        group: "ONEUS",
+        sets: [
+          { set: "La Dolce Vita", members: "Keonhee, Leedo, Seoho, Xion", status: "available" }
+        ]
+      },
+      {
+        group: "OURBIRTHDAY",
+        sets: [
+          { set: "OURBIRTHDAY", members: "Chohyejin, Shinhyewon, U", status: "available" }
+        ]
+      },
+      {
+        group: "P1Harmony",
+        sets: [
+          { set: "U Ver", members: "Intak", status: "available" }
+        ]
+      },
+      {
+        group: "PURPLE KISS",
+        sets: [
+          { set: "NEW MARK", members: "Swan", status: "available" }
+        ]
+      },
+      {
+        group: "Red Velvet",
+        sets: [
+          { set: "Summer", members: "Irene", status: "available" }
+        ]
+      },
+      {
+        group: "RIIZE",
+        sets: [
+          { set: "Sunburst", members: "Anton, Shotaro", status: "available" }
+        ]
+      },
+      {
+        group: "SAY MY NAME",
+        sets: [
+          { set: "OURVIBE", members: "Mei, Seungjoo, Shuie", status: "available" }
+        ]
+      },
+      {
+        group: "SEVENTEEN",
+        sets: [
+          { set: "ALWAYS", members: "Dino, Hoshi, Jeonghan, Seungkwan, Woozi", status: "available" },
+          { set: "Happy Burstday", members: "S.Coups", status: "available" },
+          { set: "Midsummers", members: "JEONGHAN", status: "available" }
+        ]
+      },
+      {
+        group: "SHINee",
+        sets: [
+          { set: "EVERYBODY", members: "Jonghyun, Minho, Taemin", status: "available" },
+          { set: "ATMOS", members: "Onew", status: "available" },
+          { set: "THE STORY OF LIGHT", members: "Onew", status: "available" }
+        ]
+      },
+      {
+        group: "SNSD",
+        sets: [
+          { set: "Forever1", members: "Hyoyeon, Yoona, Yuri", status: "available" },
+          { set: "SKIBIDI", members: "Hyoyeon", status: "available" }
+        ]
+      },
+      {
+        group: "STAYC",
+        sets: [
+          { set: "2love", members: "Isa 2x", status: "available" }
+        ]
+      },
+      {
+        group: "Stray Kids",
+        sets: [
+          { set: "HOLLOW", members: "BangChan, Changbin, I.N", status: "available" },
+          { set: "Rockstar", members: "Bangchan, Felix, Hyunjin", status: "available" },
+          { set: "This & That", members: "BangChan, Changbin, I.N, Lee Know", status: "available" },
+          { set: "6TH", members: "Changbin, Felix, I.N", status: "available" },
+          { set: "Karma", members: "Hyunjin, I.N, Leeknow", status: "available" },
+          { set: "Run it", members: "Felix, HAN, Hyunjin, Seungmin", status: "available" },
+          { set: "T&T", members: "Felix, HAN 2x", status: "available" }
+        ]
+      },
+      {
+        group: "THE BOYZ",
+        sets: [
+          { set: "MAVERICK", members: "Haknyeon, Hyunjae, Younghoon", status: "available" }
+        ]
+      },
+      {
+        group: "THE ROSE",
+        sets: [
+          { set: "RED", members: "Hajoon", status: "available" }
+        ]
+      },
+      {
+        group: "TREASURE",
+        sets: [
+          { set: "NEW WAV", members: "Haruto, Jeongwoo, Jihoon, Junghwan", status: "available" },
+          { set: "PULSE", members: "Haruto, Jeongwoo, Junghwan", status: "available" }
+        ]
+      },
+      {
+        group: "tripleS",
+        sets: [
+          { set: "L&P", members: "Joobin, Kotone, Lynn, Mayu, Seoah, Shion", status: "available" },
+          { set: "Moon", members: "SoHyun, Sullin", status: "available" },
+          { set: "Sun", members: "Mayu, Xinyu", status: "available" }
+        ]
+      },
+      {
+        group: "TUIde",
+        sets: [
+          { set: "Introduction", members: "Elena, Seohee, Saki, Yi Hani", status: "available" }
+        ]
+      },
+      {
+        group: "TWS",
+        sets: [
+          { set: "LOVE GUIDE", members: "Jihoon, Kyungmin, Shinyu, Youngjae", status: "available" },
+          { set: "SODA SODA", members: "Jihoon", status: "available" }
+        ]
+      },
+      {
+        group: "TWICE",
+        sets: [
+          { set: "Dive", members: "Jeongyeon, Momo, Tzuyu", status: "available" },
+          { set: "RED WHISPERS", members: "Chaeyoung, Jeongyeon, Jihyo, Nayeon, Sana", status: "available" },
+          { set: "Signal", members: "Jeongyeon, Sana", status: "available" },
+          { set: "FEEL SPECIAL", members: "Dahyun, Mina, Tzuyu", status: "available" }
+        ]
+      },
+      {
+        group: "TXT",
+        sets: [
+          { set: "Bloom", members: "Soobin, Yeonjun", status: "available" },
+          { set: "Blue Hour", members: "Huening Kai", status: "available" }
+        ]
+      },
+      {
+        group: "UNCHILD",
+        sets: [
+          { set: "WAU", members: "Evon, Evan", status: "available" }
+        ]
+      },
+      {
+        group: "UNIS",
+        sets: [
+          { set: "Milky Way", members: "Elisia, Gehlee", status: "available" }
+        ]
+      },
+      {
+        group: "VIVIZ",
+        sets: [
+          { set: "VOYAGE", members: "Umji", status: "available" }
+        ]
+      },
+      {
+        group: "WayV",
+        sets: [
+          { set: "OMY", members: "Yangyang", status: "available" }
+        ]
+      },
+      {
+        group: "WJSN",
+        sets: [
+          { set: "Flames D", members: "Dayoung", status: "available" }
+        ]
+      },
+      {
+        group: "XG",
+        sets: [
+          { set: "Hypnotize", members: "Cocona", status: "available" }
+        ]
+      },
+      {
+        group: "XLOV",
+        sets: [
+          { set: "IGod", members: "Hyun, Wumuti", status: "available" }
+        ]
+      },
+      {
+        group: "Xdinary Heroes",
+        sets: [
+          { set: "DEAD AND", members: "Gunil, Jooyeon, Jungsu", status: "available" },
+          { set: "DEAD AND 2", members: "Gunil, Jooyeon", status: "available" }
+        ]
+      },
+      {
+        group: "xikers",
+        sets: [
+          { set: "Special X", members: "Junghoon, Junmin 2x, Yechan", status: "available" }
+        ]
+      },
+      {
+        group: "ZEROBASEONE",
+        sets: [
+          { set: "Doctor", members: "Zhang Hao", status: "available" }
+        ]
+      },
+      {
+        group: "soloist",
+        sets: [
+          { set: "Lightning E", members: "Chuu", status: "available" },
+          { set: "Heart Burn", members: "Sunmi", status: "available" }
+        ]
+      }
+    ];
+
+    let currentFilter = 'all';
+    let currentSearch = '';
+
+    // Render grouped text-only cards
+    function renderCards() {
+      const grid = document.getElementById('ft-grid');
+      const countEl = document.getElementById('ft-count');
+      grid.innerHTML = '';
+
+      const query = currentSearch.trim().toLowerCase();
+      let matchingSetsTotal = 0;
+
+      ftGroups.forEach(groupObj => {
+        // Filter sets inside this group by status and search query
+        const matchedSets = groupObj.sets.filter(item => {
+          const matchesStatus = currentFilter === 'all' || item.status === currentFilter;
+          const matchesSearch =
+            !query ||
+            groupObj.group.toLowerCase().includes(query) ||
+            item.set.toLowerCase().includes(query) ||
+            item.members.toLowerCase().includes(query);
+
+          return matchesStatus && matchesSearch;
+        });
+
+        if (matchedSets.length === 0) return;
+
+        matchingSetsTotal += matchedSets.length;
+
+        const setsHTML = matchedSets.map(item => {
+          const isReserved = item.status === 'reserved';
+          const badgeHTML = isReserved
+            ? `<span class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-amber-50 text-amber-600 border border-amber-200/80 shrink-0">reserved</span>`
+            : `<span class="px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-emerald-50 text-emerald-600 border border-emerald-200/70 shrink-0">available</span>`;
+
+          return `
+            <div class="py-2.5 px-3.5 rounded-2xl bg-[#FDF9FA] border border-pink-100/60 flex items-center justify-between gap-3 ${isReserved ? 'opacity-75' : ''}">
+              <div class="min-w-0 text-xs leading-relaxed">
+                <span class="font-bold text-gray-800">${item.set}:</span>
+                <span class="text-gray-600 ml-1">${item.members}</span>
+              </div>
+              ${badgeHTML}
+            </div>
+          `;
+        }).join('');
+
+        const groupCardHTML = `
+          <div class="bg-white rounded-3xl p-4 shadow-2xs border border-pink-100/80">
+            <div class="flex items-center justify-between mb-2.5 px-1">
+              <h3 class="text-xs font-bold text-pink-500 tracking-wide">${groupObj.group}</h3>
+              <span class="text-[10px] text-gray-400">${matchedSets.length} ${matchedSets.length === 1 ? 'set' : 'sets'}</span>
+            </div>
+            <div class="space-y-1.5">
+              ${setsHTML}
+            </div>
+          </div>
+        `;
+
+        grid.innerHTML += groupCardHTML;
+      });
+
+      countEl.innerText = `${matchingSetsTotal} ${matchingSetsTotal === 1 ? 'set' : 'sets'}`;
+
+      if (matchingSetsTotal === 0) {
+        grid.innerHTML = `<div class="text-center py-8 text-xs text-gray-400 bg-white rounded-3xl border border-pink-100/60">no matching cards found</div>`;
+      }
+    }
+
+    // Search input handler
+    function handleSearch() {
+      const input = document.getElementById('ft-search');
+      const clearBtn = document.getElementById('clear-search-btn');
+      currentSearch = input.value;
+
+      if (currentSearch.length > 0) {
+        clearBtn.classList.remove('hidden');
+      } else {
+        clearBtn.classList.add('hidden');
+      }
+
+      renderCards();
+    }
+
+    // Clear search input
+    function clearSearch() {
+      const input = document.getElementById('ft-search');
+      input.value = '';
+      currentSearch = '';
+      document.getElementById('clear-search-btn').classList.add('hidden');
+      renderCards();
+    }
+
+    // Filter button handler
+    function filterFT(status) {
+      currentFilter = status;
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        if (btn.dataset.filter === status) {
+          btn.className = "filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-[#4A3F44] text-white transition-all shrink-0 shadow-2xs";
+        } else {
+          btn.className = "filter-btn px-4 py-2 rounded-full text-xs font-medium bg-white text-gray-600 border border-pink-100 hover:bg-pink-50/50 transition-all shrink-0";
+        }
+      });
+
+      renderCards();
+    }
+
+    // Tab switcher handler (FT vs LF)
+    function switchTab(tab) {
+      const tabFt = document.getElementById('tab-ft');
+      const tabLf = document.getElementById('tab-lf');
+      const secFt = document.getElementById('section-ft');
+      const secLf = document.getElementById('section-lf');
+
+      if (tab === 'ft') {
+        tabFt.className = "py-2.5 px-4 rounded-xl text-xs font-bold bg-white text-gray-800 shadow-sm transition-all";
+        tabLf.className = "py-2.5 px-4 rounded-xl text-xs font-medium text-gray-500 hover:text-gray-700 transition-all";
+        secFt.classList.remove('hidden');
+        secLf.classList.add('hidden');
+      } else {
+        tabLf.className = "py-2.5 px-4 rounded-xl text-xs font-bold bg-white text-gray-800 shadow-sm transition-all";
+        tabFt.className = "py-2.5 px-4 rounded-xl text-xs font-medium text-gray-500 hover:text-gray-700 transition-all";
+        secLf.classList.remove('hidden');
+        secFt.classList.add('hidden');
+      }
+    }
+
+    // Copy username to clipboard
+    function copyUsername() {
+      const username = document.getElementById('username-text').innerText;
+      const tempInput = document.createElement('input');
+      tempInput.value = username;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      document.execCommand('copy');
+      document.body.removeChild(tempInput);
+
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-msg').innerText = `copied "${username}"!`;
+      toast.classList.remove('opacity-0');
+      setTimeout(() => {
+        toast.classList.add('opacity-0');
+      }, 2200);
+    }
+
+    window.onload = () => {
+      renderCards();
+    };
+  </script>
+</body>
+</html>
+```
